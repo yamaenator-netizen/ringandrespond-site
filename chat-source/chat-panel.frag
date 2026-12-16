@@ -11,9 +11,9 @@
       </button>
     </div>
     <div class="chat-log" id="chatLog" aria-live="polite" aria-relevant="additions">
-      <div class="message assistant">Hi! I’m an automated assistant. Ask me about Sunny, what the pilot costs, how buying works, finding your way around the site — or tap Start my pilot to go straight to checkout.</div>
+      <div class="message assistant">Hi! I’m an automated assistant. Ask me about Sunny, what the pilot costs, how buying works, finding your way around the site — or tap Join the pilot list to hold your place — no charge.</div>
       <div class="starter-chips" id="starterChips" aria-label="Suggested questions">
-        <button class="starter-chip" type="button" data-start-signup>Start my pilot</button>
+        <button class="starter-chip" type="button" data-start-signup>Join the pilot list</button>
         <button class="starter-chip" type="button">What can Sunny do?</button>
         <button class="starter-chip" type="button">How does buying work?</button>
         <button class="starter-chip" type="button">What does it cost?</button>
