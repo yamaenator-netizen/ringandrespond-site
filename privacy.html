@@ -375,9 +375,9 @@ a.btn.hdrB-cta,.hdrB-cta{display:inline-flex;align-items:center;justify-content:
       </button>
     </div>
     <div class="chat-log" id="chatLog" aria-live="polite" aria-relevant="additions">
-      <div class="message assistant">Hi! I’m an automated assistant. Ask me about Sunny, what the pilot costs, how buying works, finding your way around the site — or tap Start my pilot to go straight to checkout.</div>
+      <div class="message assistant">Hi! I’m an automated assistant. Ask me about Sunny, what the pilot costs, how buying works, finding your way around the site — or tap Join the pilot list to hold your place — no charge.</div>
       <div class="starter-chips" id="starterChips" aria-label="Suggested questions">
-        <button class="starter-chip" type="button" data-start-signup>Start my pilot</button>
+        <button class="starter-chip" type="button" data-start-signup>Join the pilot list</button>
         <button class="starter-chip" type="button">What can Sunny do?</button>
         <button class="starter-chip" type="button">How does buying work?</button>
         <button class="starter-chip" type="button">What does it cost?</button>
@@ -415,7 +415,7 @@ a.btn.hdrB-cta,.hdrB-cta{display:inline-flex;align-items:center;justify-content:
          taps). Anything that happens while the file is in flight is
          queued here and replayed by the brain the moment it
          initializes - no lost first message, no dead first click. */
-      var BRAIN_URL = '/chat-brain.js?v=c654aac377';
+      var BRAIN_URL = '/chat-brain.js?v=1e7aa0fb88';
       var shellLauncher = document.getElementById('chatLauncher');
       var shellForm = document.getElementById('chatForm');
       var shellInput = document.getElementById('chatInput');
@@ -594,8 +594,8 @@ a.btn.hdrB-cta,.hdrB-cta{display:inline-flex;align-items:center;justify-content:
               if (en.isIntersecting) {
                 timer = setTimeout(function () {
                   tailored = true;
-                  cta.innerHTML = 'Start your pilot — $0 setup ' + arrow;
-                  tailorNote('$0 setup · first month is a guaranteed 30-day pilot · then $199 or $299/mo');
+                  cta.innerHTML = 'Join the pilot list — no charge ' + arrow;
+                  tailorNote('$0 setup · pilot list open, no charge to join · then $199 or $299/mo when your pilot starts');
                   io.disconnect();
                 }, 3000);
               } else if (timer) { clearTimeout(timer); timer = null; }

@@ -304,7 +304,7 @@ a.btn.hdrB-cta,.hdrB-cta{display:inline-flex;align-items:center;justify-content:
 
 <h2>5. The pilot and the money-back guarantee</h2>
 <ul>
-<li>Your first month is a <strong>paid 30-day pilot</strong>, paid up front by card through Stripe. Setup is free and done-for-you.</li>
+<li>Joining the pilot list costs nothing and charges nothing. Your pilot begins only after we accept your practice, you accept these pilot terms, and your BAA is signed; your first month is then a <strong>paid 30-day pilot</strong>, paid up front by card through Stripe. No payment is taken before pilot acceptance and a signed BAA. Setup is free and done-for-you.</li>
 <li><strong>Guarantee:</strong> if Sunny doesn't earn her keep in the first 30 days, email <a href="mailto:hello@ringandrespond.com">hello@ringandrespond.com</a> within the 30 days and we refund the full first month. Unconditional — no forms, no exit interview, no questions about why.</li>
 <li>Around day 25 you receive a capture report: every call Sunny caught, what callers asked for, and what your team confirmed.</li>
 <li>If you don't ask for the refund, the plan simply continues under Section 6.</li>
@@ -313,11 +313,9 @@ a.btn.hdrB-cta,.hdrB-cta{display:inline-flex;align-items:center;justify-content:
 <h2>6. Pricing and billing</h2>
 <ul>
 <li><strong>After-Hours Capture: $199/month</strong> per location (nights, weekends, holidays).</li>
-<li><strong>24/7 Complete: $299/month</strong> per location (adds lunch-hour and busy-desk overflow coverage).</li>
-<li><strong>Setup: $0.</strong> Your plan includes generous talk minutes each month — 500 on After-Hours Capture, 1,000 on 24/7 Complete — and past them, a small overage of $0.25 a minute. No other recurring fees beyond the monthly rate for your plan.</li>
-<li><strong>Additional locations save 20%</strong> — $159/month (After-Hours Capture) or $239/month (24/7 Complete) for each location after the first.</li>
+<li><strong>24/7 Complete: $299/month</strong> per location (after-hours coverage now; daytime overflow coverage joins once proven end to end).</li>
+<li><strong>Setup: $0.</strong> Your plan includes generous talk minutes each month — 500 on After-Hours Capture, 1,000 on 24/7 Complete — and past them, a small overage of $0.25 a minute. Beyond the monthly rate, the only recurring charge is that minute overage, plus any add-on you separately agree to in writing.</li>
 <li>After the pilot, billing is <strong>month-to-month</strong> through Stripe. There is no long-term contract and no exit fee. You may cancel any time by emailing <a href="mailto:hello@ringandrespond.com">hello@ringandrespond.com</a>; cancellation takes effect at the end of the current paid month.</li>
-<li>At your day-30 review we may offer an annual option — two months free ($1,990 or $2,990 per year). It is always your choice, never automatic.</li>
 <li>If we change prices, we will tell existing customers by email at least 30 days before the change applies to them.</li>
 </ul>
 
@@ -379,9 +377,9 @@ a.btn.hdrB-cta,.hdrB-cta{display:inline-flex;align-items:center;justify-content:
       </button>
     </div>
     <div class="chat-log" id="chatLog" aria-live="polite" aria-relevant="additions">
-      <div class="message assistant">Hi! I’m an automated assistant. Ask me about Sunny, what the pilot costs, how buying works, finding your way around the site — or tap Start my pilot to go straight to checkout.</div>
+      <div class="message assistant">Hi! I’m an automated assistant. Ask me about Sunny, what the pilot costs, how buying works, finding your way around the site — or tap Join the pilot list to hold your place — no charge.</div>
       <div class="starter-chips" id="starterChips" aria-label="Suggested questions">
-        <button class="starter-chip" type="button" data-start-signup>Start my pilot</button>
+        <button class="starter-chip" type="button" data-start-signup>Join the pilot list</button>
         <button class="starter-chip" type="button">What can Sunny do?</button>
         <button class="starter-chip" type="button">How does buying work?</button>
         <button class="starter-chip" type="button">What does it cost?</button>
@@ -419,7 +417,7 @@ a.btn.hdrB-cta,.hdrB-cta{display:inline-flex;align-items:center;justify-content:
          taps). Anything that happens while the file is in flight is
          queued here and replayed by the brain the moment it
          initializes - no lost first message, no dead first click. */
-      var BRAIN_URL = '/chat-brain.js?v=c654aac377';
+      var BRAIN_URL = '/chat-brain.js?v=1e7aa0fb88';
       var shellLauncher = document.getElementById('chatLauncher');
       var shellForm = document.getElementById('chatForm');
       var shellInput = document.getElementById('chatInput');
@@ -598,8 +596,8 @@ a.btn.hdrB-cta,.hdrB-cta{display:inline-flex;align-items:center;justify-content:
               if (en.isIntersecting) {
                 timer = setTimeout(function () {
                   tailored = true;
-                  cta.innerHTML = 'Start your pilot — $0 setup ' + arrow;
-                  tailorNote('$0 setup · first month is a guaranteed 30-day pilot · then $199 or $299/mo');
+                  cta.innerHTML = 'Join the pilot list — no charge ' + arrow;
+                  tailorNote('$0 setup · pilot list open, no charge to join · then $199 or $299/mo when your pilot starts');
                   io.disconnect();
                 }, 3000);
               } else if (timer) { clearTimeout(timer); timer = null; }

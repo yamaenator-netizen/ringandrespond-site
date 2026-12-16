@@ -1,12 +1,12 @@
 # Ring & Respond — Sunny
 
-> Sunny by Ring & Respond is an AI receptionist for dental offices. She answers the calls the front desk can't get to — overflow, lunch, and after hours — in the practice's own name. Slogan: "Answered with a smile." Updated November 2026.
+> Sunny by Ring & Respond is an AI receptionist for dental offices. She answers the calls the front desk can't get to after hours, in the practice's own name. Slogan: "Answered with a smile." Updated December 2026. Live answering is paused during her tower move; the pilot list is open with no charge to join.
 
 ## In one sentence
-Sunny turns every missed call into a name, a number, and a next step — sorted before you open.
+Every call Sunny answers is logged with what the caller shares — a name, a number, and a next step, ready before you open.
 
 ## Contact
-- Hear Sunny live (public demo line): (619) 215-0371
+- Demo line (619) 215-0371 — paused while Sunny moves to her permanent home; live answering resumes when her tower is up. Pilot list open, no charge to join.
 - Email: hello@ringandrespond.com
 - Website: https://ringandrespond.com/
 - Office dashboard (in build): app.ringandrespond.com
@@ -14,40 +14,39 @@ Sunny turns every missed call into a name, a number, and a next step — sorted 
 ## The problem (one published statistic)
 - In Patient Prism's 2025 analysis of 11.5 million dental calls (8,280 locations), 31 of every 100 callers hung up before reaching anyone. (Vendor platform data, cited as such.)
 
-## Live today
-- Answers in the practice's name — after-hours and 24/7 overflow.
+## Proven capability — live answering paused during the tower move
+- Answers in the practice's name after hours (evenings, weekends, holidays). Daytime overflow joins only once proven end to end; until then pilot reserve, not live daytime. Payment is paused while mock, ear, and lock gates are open — pilot list, no charge until live.
 - Capture-it-right intake: caller name, callback number read back digit-by-digit, new/existing patient, preferred callback window.
-- 3-tier urgency sort: true emergencies directed to 911/urgent care, with an instant team alert; urgents sit at the top of the list.
+- Caller-reported urgency first: true emergencies are directed to call 911 or go to urgent care; caller-reported urgency sits at the top of the list. Urgent alerts are designed/partly proven, not a live claim.
 - Callers talk to Sunny, not a voicemail box: a real conversation, with honest AI and recording disclosure.
 - Full conversations in English.
 - Insurance-question capture: carrier plus the caller's exact question, word for word, for the team to answer. Capture only — this is not insurance verification.
-- One morning callback list, urgencies first, ready before the office opens.
+- One morning callback list, caller-reported urgency first, ready before the office opens.
 - Owner proof report: the week's calls, requests, and urgency mix.
 - The same Sunny at every location.
 - Honest boundary: Sunny does not book into the practice's schedule today and never touches the patient database. The team calls back — in control.
 
 ## Not live today (state + gate named on every line)
 - Full conversations in Spanish, Arabic, and Farsi — IN BUILD (each language goes live only after real-path proof plus an ear pass; Spanish is closest).
-- Missed-call text-back — OFF the menu today (carrier texting approval; A2P registration rejected 2026-11-13, resubmission pending the EIN confirmation). Never sold or charged for before it exists.
+- Missed-call text-back — OFF the menu today, waiting on carrier approval. Never sold or charged for before it exists.
 - Appointment confirmations and same-day backfill of cancelled slots — IN BUILD (rides texting approval + schedule read; books nothing).
 - Recall and reactivation runs on the office's own list — IN BUILD.
 - Review requests by text — IN BUILD (a QR version is LIVE today).
 - Booking into Open Dental — PILOT (direct booking proven 6-for-6 on Open Dental's test system/sandbox 2026-11-20; pilot offices first; nothing is booked by Sunny at a live office until booking is live and proven there).
 - Insurance eligibility verification — IN BUILD (works in our test environment today; production comes with a signed pilot office, BAA first).
-- Patient billing portal (patients pay the office directly) — IN BUILD, later phase.
 - Caller recognition and intent — IN BUILD, phased: Phase 1 (with the office dashboard) labels every call by intent (book / reschedule / billing / insurance / emergency) from the conversation itself and recognizes repeat callers from Sunny's own call history. Phase 2 (with the Open Dental connection) adds full patient match — a caller card with name, next appointment, and pending treatment. Neither phase is live today; Sunny does not match patient records today.
 
 ## Option — office-controlled
-- Warm transfer to the on-call dentist: NOT AVAILABLE YET — a spec item until the transfer path is built and tested end-to-end. When it ships, it is an office-controlled ON/OFF option: ON = a true emergency can be connected live to the on-call dentist. OFF = Sunny captures the details, flags it urgent, and alerts the team instead.
+- Warm transfer to the on-call dentist: NOT AVAILABLE YET — a spec item until the transfer path is built and tested end-to-end. When it ships, it is an office-controlled ON/OFF option: ON = a true emergency can be connected live to the on-call dentist. OFF = Sunny captures the details and flags it first on the morning list instead.
 
 ## Pricing
 - After-Hours Capture — $199/mo.
 - 24/7 Complete — $299/mo.
 - Booked — $449/mo. Not sold today — direct booking is in PILOT (proven 6-for-6 on Open Dental's test system, pilot offices first); Booked starts when booking is live and proven at real offices. Sunny captures-only until then.
 - Complete System — $549/mo. OFF as a buyable package today — 1,500 minutes a month and 300 insurance eligibility checks included ($1.95 per check past those); sold only once its automated checking passes our measured labor test — until then, not sold at any price.
-- $0 setup. Minutes included: 500 a month on After-Hours Capture, 1,000 on 24/7 Complete — past them, a small overage of $0.25/min. Month-to-month.
+- $0 setup. Minutes included: 500 a month on After-Hours Capture, 1,000 on 24/7 Complete. Past your included minutes, additional talk time is $0.25 per minute. Month-to-month.
 - Included minutes: After-Hours Capture 500/mo · 24/7 Complete 1,000/mo · Booked 1,000/mo · Complete System 1,500/mo.
-- Paid 30-day pilot: first month up front, unconditional money-back guarantee — email hello@ringandrespond.com within 30 days.
+- Pilot list open, no charge to join (email hello@ringandrespond.com). Payment is paused while live answering is paused and mock/ear/lock gates are open. When a pilot starts — after pilot acceptance and a signed BAA — it is a paid 30-day pilot: first month up front, unconditional money-back guarantee, email hello@ringandrespond.com within 30 days. Billing and the guarantee begin at go-live.
 - Go-live in days, not weeks. Switching = keep your number, turn on forwarding (overflow + after-hours), change your mind by turning forwarding off.
 - Your patients' information is protected: a signed Business Associate Agreement (BAA) is in place before any patient information flows to Sunny.
 
