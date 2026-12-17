@@ -66,8 +66,11 @@
       .chat-panel { right: 14px; bottom: calc(74px + env(safe-area-inset-bottom)); width: calc(100vw - 28px); max-height: calc(100dvh - 94px); }
       .chat-log { min-height: 190px; }
 }
-.chat-launcher { transition: opacity .25s ease, transform .25s ease; }
-body.bar-on .chat-launcher { opacity: 0; pointer-events: none; transform: translateY(10px); }
+.chat-launcher { transition: bottom .25s ease; }
+@media (max-width: 719px) {
+body.bar-on .chat-launcher { bottom: calc(78px + env(safe-area-inset-bottom)); }
+body.bar-on .chat-panel { bottom: calc(142px + env(safe-area-inset-bottom)); }
+}
 .signup-card a.checkout-button{display:block;text-align:center;text-decoration:none}
 /* === Variant B header (hdrB-) — Logo only · Guides dropdown · static pill, evolved === */
 .hdrB-header{padding:0 16px;margin-top:12px;position:relative;z-index:40;background:transparent;border-bottom:0}
