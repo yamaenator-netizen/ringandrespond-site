@@ -90,7 +90,7 @@ section{padding:64px 0}
 .one-line{margin:18px 0 6px;background:var(--ink);color:#EAF6FB;border-radius:14px;padding:16px 20px;font-size:16.5px}
 .one-line strong{color:#fff}
 .ml-flex{display:flex;gap:40px;align-items:flex-start;margin-top:26px}
-.ml-phone{flex:0 0 auto;width:360px;max-width:92vw;margin:0 auto;background:#141619;border-radius:52px;padding:11px;box-shadow:0 34px 80px rgba(23,25,27,.30)}
+.ml-phone{flex:0 0 auto;width:320px;max-width:92vw;margin:0 auto;background:#141619;border-radius:52px;padding:11px;box-shadow:0 34px 80px rgba(23,25,27,.30)}
 .ml-screen{border-radius:42px;overflow:hidden;background:linear-gradient(180deg,#F4F5F6,#E9EBED);padding:18px 12px 20px;position:relative}
 .ml-island{width:104px;height:27px;border-radius:999px;background:#04141D;margin:0 auto 10px}
 .ml-clock{text-align:center;color:#17191B}
@@ -276,8 +276,10 @@ section{padding:64px 0}
 .finale{background:var(--ink);color:#fff;text-align:center;padding:80px 0}
 .finale h2{color:#fff;font-size:34px;margin-bottom:12px}
 .finale .fl{color:#EAF6FB;max-width:620px;margin:0 auto 24px;font-size:17.5px}
-.finale .logo-card{display:inline-block;background:#fff;border-radius:18px;padding:16px 26px;margin-bottom:26px}
-.finale .logo-card img{height:118px;width:auto}
+.finale .logo-card{display:inline-block;background:#fff;border-radius:18px;padding:20px 34px;margin-bottom:26px}
+.finale .logo-card img{height:84px;width:auto}
+.finale .logo-name{display:block;font-family:"Archivo",sans-serif;font-size:23px;font-weight:800;color:#0C4A5E;margin-top:6px}
+.finale .logo-tag{display:block;font-size:13.5px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:#8A5A00;margin-top:3px}
 .finale-chips{list-style:none;display:flex;flex-wrap:wrap;gap:9px;justify-content:center;margin:26px auto 0;max-width:780px}
 .finale-chips li{border:1px solid rgba(255,255,255,.30);border-radius:999px;padding:6px 14px;font-size:13.5px;color:#EAF6FB}
 .finale-write{margin-top:22px;color:rgba(255,255,255,.78);font-size:15px}
@@ -296,7 +298,7 @@ footer a{color:var(--link)}
   .stepper::before{display:none}
   .hub-grid{grid-template-columns:1fr 1fr}
   .ml-flex{flex-direction:column;align-items:center}
-  .ml-phone{width:min(440px,92vw)}
+  .ml-phone{width:min(360px,92vw)}
   .ml-side{width:100%;max-width:680px}
 }
 @media(max-width:560px){
@@ -363,7 +365,7 @@ body.es .lang-en-hero{display:none}
   .stat-band{flex-direction:column;align-items:flex-start;gap:8px;padding:24px}
   .stat-num{font-size:74px}
   .ml-flex{flex-direction:column;gap:26px}
-  .ml-phone{width:338px}
+  .ml-phone{width:min(320px,92vw)}
   .ml-side{min-width:0;width:100%}
   .thread{display:none}
   .ptable{grid-template-columns:1fr}
@@ -1189,7 +1191,7 @@ document.querySelectorAll('.faq-acc').forEach(function (d) {
 
 <section class="finale" id="call">
   <div class="wrap">
-    <div class="logo-card"><img src="assets/logo-lockup.webp" alt="Ring &amp; Respond logo — Sunny, answered with a smile"></div>
+    <div class="logo-card"><img src="assets/logo-icon.webp" alt="Ring &amp; Respond handset-sun logo"><span class="logo-name">Ring &amp; Respond</span><span class="logo-tag">Answered with a smile</span></div>
     <h2>Sunny is moving — and the pilot is open.</h2>
     <p class="fl">Sunny is moving to her permanent home — live answering resumes the moment her tower is up. Join the pilot list today — no charge. When your pilot starts: $199 or $299 for the first month, $0 setup, unconditional money-back guarantee, with pilot acceptance and a signed BAA before any payment.</p>
     <p><a class="btn" href="#pricing">Join the pilot</a></p>
