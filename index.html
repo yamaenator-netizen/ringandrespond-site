@@ -295,7 +295,9 @@ footer a{color:var(--link)}
   .stepper{grid-template-columns:1fr 1fr}
   .stepper::before{display:none}
   .hub-grid{grid-template-columns:1fr 1fr}
-  .ml-flex{flex-direction:column}
+  .ml-flex{flex-direction:column;align-items:center}
+  .ml-phone{width:min(440px,92vw)}
+  .ml-side{width:100%;max-width:680px}
 }
 @media(max-width:560px){
   .ptable,.mgrid,.dash-grid,.hub-grid,.stepper{grid-template-columns:1fr}
@@ -376,6 +378,10 @@ body.es .lang-en-hero{display:none}
   .hub-grid{grid-template-columns:1fr 1fr}
   .htile{font-size:14px;padding:12px 13px}
   .dash-grid{grid-template-columns:1fr}
+  .dash-panel{min-width:0}
+  .dash-panel li{flex-wrap:wrap}
+  .monitor .dash-mock{padding:16px}
+  .monitor-bezel{padding:8px}
   .finale h2{font-size:27px}
   footer .wrap{flex-direction:column;align-items:flex-start}
 }
