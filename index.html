@@ -91,7 +91,8 @@ section{padding:64px 0}
 .one-line strong{color:#fff}
 .ml-flex{display:flex;gap:40px;align-items:flex-start;margin-top:26px}
 .ml-phone{flex:0 0 auto;width:320px;max-width:92vw;margin:0 auto;background:#141619;border-radius:52px;padding:11px;box-shadow:0 34px 80px rgba(23,25,27,.30)}
-.ml-screen{border-radius:42px;overflow:hidden;background:linear-gradient(180deg,#F4F5F6,#E9EBED);padding:18px 12px 20px;position:relative}
+.ml-screen{border-radius:42px;overflow:hidden;background:linear-gradient(180deg,#F4F5F6,#E9EBED);padding:18px 12px 20px;position:relative;max-height:540px}
+.ml-screen::after{content:"";position:absolute;left:0;right:0;bottom:0;height:90px;background:linear-gradient(180deg,rgba(233,235,237,0),#E9EBED 82%);pointer-events:none}
 .ml-island{width:104px;height:27px;border-radius:999px;background:#04141D;margin:0 auto 10px}
 .ml-clock{text-align:center;color:#17191B}
 .ml-clock .t{font-size:64px;font-weight:200;line-height:1}
