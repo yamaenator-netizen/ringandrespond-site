@@ -98,7 +98,7 @@
       function answerFor(question) {
         var q = question.toLowerCase().replace(/[^a-z0-9$@.\s-]/g, ' ');
         if (includesAny(q, ['sign up', 'signup', 'start my pilot', 'get started', 'checkout', 'enroll'])) return '__START_SIGNUP__';
-        if (includesAny(q, ['call me', 'call back', 'callback', 'give me a call', 'have yama call', 'request a call', 'phone call with', 'yama call me']) && !includesAny(q, ['callback list', 'call back patients', 'call patients back', 'does sunny call', 'will sunny call', 'sunny call back'])) return '__START_CALLBACK__';
+        if (includesAny(q, ['call me', 'call back', 'callback', 'give me a call', 'request a call', 'phone call with']) && !includesAny(q, ['callback list', 'call back patients', 'call patients back', 'does sunny call', 'will sunny call', 'sunny call back'])) return '__START_CALLBACK__';
         if (includesAny(q, ['where is', 'where are', 'where can i', 'where do i'])) {
           if (includesAny(q, ['demo', 'hear sunny', 'listen'])) return '__GOTO_demo__';
           if (includesAny(q, ['pricing', 'price', 'cost', 'plans'])) return '__GOTO_pricing__';
