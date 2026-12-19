@@ -1,0 +1,63 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hear Sunny in 30 seconds — sample</title><style>
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"Segoe UI",Roboto,sans-serif;background:#faf6ef;color:#173a3a}
+.wrap{max-width:640px;margin:0 auto;padding:36px 20px 60px}
+.eyebrow{letter-spacing:.18em;font-size:12px;font-weight:800;color:#b8860b}
+h1{font-size:32px;line-height:1.15;margin:10px 0}
+.lede{color:#33565a;font-size:16.5px;line-height:1.55}
+.play{display:block;width:100%;background:#0c4a5e;color:#fff;border:0;border-radius:16px;padding:20px;font-size:19px;font-weight:800;cursor:pointer;margin:22px 0 8px}
+.note{text-align:center;color:#6b7f7f;font-size:13px}
+.line{background:#fff;border:1px solid #e3ddd0;border-radius:14px;padding:14px 16px;margin:10px 0;font-size:15.5px;line-height:1.5;opacity:.45}
+.line.on{opacity:1;border-color:#f5b921}
+.line b{color:#0c4a5e}
+h2{margin:34px 0 6px;font-size:22px}
+.check{background:#fff;border:1px solid #e3ddd0;border-radius:16px;padding:18px}
+.check label{display:flex;gap:12px;padding:11px 0;border-bottom:1px solid #f0ead9;font-size:15.5px;cursor:pointer}
+.check label:last-of-type{border-bottom:0}
+.check input{width:20px;height:20px;accent-color:#0c4a5e}
+.result{font-weight:800;margin:14px 0 0;color:#0c4a5e}
+.small{color:#6b7f7f;font-size:12.5px;margin-top:22px;line-height:1.55}
+</style></head><body><div class="wrap">
+<div class="eyebrow">SUNNY BY RING &amp; RESPOND · SAMPLE</div>
+<h1>Hear Sunny in 30 seconds.</h1>
+<p class="lede">No signup. One invented caller, one after-hours call — exactly how Sunny greets, captures, and closes.</p>
+<audio id="call" src="taste-call.mp3" preload="auto"></audio>
+<button class="play" id="play">▶ Hear the sample call</button>
+<p class="note">Sample call · invented caller and office · sound on</p>
+<div id="lines">
+<div class="line"><b>Sunny:</b> Thank you for calling Harborview Dental, this is Sunny. How can I help you tonight?</div>
+<div class="line"><b>Caller:</b> Hi, this is Daniel. My molar cracked at dinner and it throbs when I bite.</div>
+<div class="line"><b>Sunny:</b> I'm sorry, Daniel, that sounds painful. When did it crack — tonight at dinner?</div>
+<div class="line"><b>Caller:</b> Yes, tonight. It's throbbing.</div>
+<div class="line"><b>Sunny:</b> Thank you, Daniel. Let me confirm: cracked molar tonight, throbbing when you bite, marked urgent for the morning list. Is the number you're calling from the best one to reach you?</div>
+<div class="line"><b>Caller:</b> Yes, that's the best one.</div>
+<div class="line"><b>Sunny:</b> You're all set, Daniel. The office sees this first in the morning, urgent first. If the pain gets worse tonight, call us back right away. Take care.</div>
+</div>
+<h2>Where do calls leak at your office?</h2>
+<p class="lede">Tick what sounds familiar.</p>
+<div class="check" id="check">
+<label><input type="checkbox"> Calls after close go to voicemail</label>
+<label><input type="checkbox"> Lunch hour, lines ring out</label>
+<label><input type="checkbox"> Monday voicemail pile, half never call back</label>
+<label><input type="checkbox"> Front desk drowning, callers hang up</label>
+<label><input type="checkbox"> No list of who called or why</label>
+<p class="result" id="result">Tick one — we will show what Sunny catches.</p>
+</div>
+<p style="text-align:center;margin-top:26px"><a href="/pricing" style="color:#0c4a5e;font-weight:800">See the two pilot plans</a> · <a href="/" style="color:#0c4a5e;font-weight:800">Ring &amp; Respond home</a></p>
+<p class="small">True states: answering English live in pilot · booking PILOT (proven on Open Dental test system) · insurance check IN BUILD. A signed BAA is in place before any patient information flows to Sunny.</p>
+</div>
+<script>
+var lines=[].slice.call(document.querySelectorAll('.line'));
+var call=document.getElementById('call');
+document.getElementById('play').onclick=function(){
+  lines.forEach(function(l){l.classList.add('on')});
+  call.currentTime=0; call.play();
+};
+var boxes=[].slice.call(document.querySelectorAll('#check input'));
+document.getElementById('check').onchange=function(){
+  var n=boxes.filter(function(b){return b.checked}).length;
+  document.getElementById('result').textContent =
+    n===0 ? 'Tick one — we will show what Sunny catches.' :
+    n+' leak'+(n>1?'s':'')+' ticked. Sunny catches every one of those calls and puts them on one morning list, urgent first.';
+};
+</script></body></html>
