@@ -1,0 +1,59 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Which Sunny fits your front desk? — sandbox</title><style>
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"Segoe UI",Roboto,sans-serif;background:#faf6ef;color:#173a3a}
+.wrap{max-width:640px;margin:0 auto;padding:32px 20px 56px}
+.eyebrow{letter-spacing:.16em;font-size:11px;font-weight:800;color:#b8860b}
+h1{font-size:28px;margin:8px 0 4px}.lede{color:#33565a;line-height:1.55}
+.q{background:#fff;border:1px solid #e3ddd0;border-radius:16px;padding:18px;margin:12px 0}
+.q p{font-weight:800;margin:0 0 10px}
+.opt{display:block;width:100%;text-align:left;background:#faf6ef;border:2px solid #e3ddd0;border-radius:12px;padding:12px 14px;margin:8px 0;font-size:15px;cursor:pointer}
+.opt.sel{border-color:#0c4a5e;background:#e8f2f5;font-weight:700}
+#result{display:none;background:#0c4a5e;color:#fff;border-radius:16px;padding:22px;margin:16px 0}
+#result h2{margin:0 0 8px}#result p{line-height:1.6}
+.btn{display:inline-block;background:#f5b921;color:#173a3a;border-radius:10px;padding:12px 18px;font-weight:800;text-decoration:none;margin:8px 8px 0 0}
+.small{color:#6b7f7f;font-size:12.5px;margin-top:20px;line-height:1.6}
+</style></head><body><div class="wrap">
+<div class="eyebrow">SUNNY BY RING &amp; RESPOND · FIT CHECK</div>
+<h1>Which Sunny fits your front desk?</h1>
+<p class="lede">Five questions. One clear pick, with the reason. Like a tailor measures, then picks the suit.</p>
+<div id="quiz"></div>
+<div id="result"></div>
+<p class="small">Your answers stay on this page — nothing saved or sent. True states: PILOT OPEN · English live · Spanish coming soon · $0 setup · paid 30-day pilot, money-back guarantee, billing starts at go-live.</p>
+</div>
+<script>
+var Q=[
+ ["When do calls go unanswered?",[["After close / nights",0],["Lunch + busy hours too",2],["All day, one person every job",2]]],
+ ["How many calls a week slip to voicemail?",[["A few",0],["10–30",1],["More than 30",2]]],
+ ["Who answers when the desk is full?",[["Voicemail",1],["Another staff member stops work",2],["Nobody — callers hang up",2]]],
+ ["What hurts most in the morning?",[["Voicemail pile, no names",0],["Urgent callers buried",1],["Team starts behind every day",2]]],
+ ["What do you want first?",[["Nights covered, simple start",0],["Desk relief all day",2]]]
+];
+var score=0,answered=0;
+var quiz=document.getElementById('quiz');
+Q.forEach(function(item,qi){
+ var d=document.createElement('div');d.className='q';
+ d.innerHTML='<p>'+(qi+1)+'. '+item[0]+'</p>';
+ item[1].forEach(function(o){
+  var b=document.createElement('button');b.className='opt';b.textContent=o[0];
+  b.onclick=function(){
+   if(b.classList.contains('sel'))return;
+   var prev=d.querySelector('.sel');
+   if(prev){score-=+prev.dataset.v;prev.classList.remove('sel');}
+   else answered++;
+   b.classList.add('sel');b.dataset.v=o[1];score+=o[1];
+   if(answered===Q.length)show();
+  };
+  d.appendChild(b);
+ });
+ quiz.appendChild(d);
+});
+function show(){
+ var r=document.getElementById('result');r.style.display='block';
+ if(score<=3){
+  r.innerHTML='<h2>Your pick: After-Hours Capture — $199/mo</h2><p>Your leak is nights and after close. Sunny answers, captures who called and why, urgent first on the morning list. 500 minutes included, $0 setup.</p><p>Risk removed: paid 30-day pilot, money-back guarantee, billing starts at go-live.</p><a class="btn" href="/hear-sunny">▶ Hear Sunny — 30 seconds</a><a class="btn" href="/pricing">Join the pilot list — no charge</a>';
+ }else{
+  r.innerHTML='<h2>Your pick: 24/7 Complete — $299/mo</h2><p>Your desk drowns all day, not just nights. Sunny takes overflow and after-hours so your team takes care of patients. 1,000 minutes included, $0 setup.</p><p>Risk removed: paid 30-day pilot, money-back guarantee, billing starts at go-live.</p><a class="btn" href="/hear-sunny">▶ Hear Sunny — 30 seconds</a><a class="btn" href="/pricing">Join the pilot list — no charge</a>';
+ }
+ r.scrollIntoView({behavior:'smooth'});
+}
+</script></body></html>
