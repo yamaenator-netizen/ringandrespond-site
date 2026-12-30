@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Everything Sunny Does — Front-Desk Help for Dental Offices | Ring &amp; Respond</title>
+<meta name="description" content="Everything Sunny can do for a dental front desk — after-hours answering, morning callback list, booking pilot, insurance in build, languages coming — every claim labelled LIVE, PILOT, IN BUILD or COMING. Your front desk, taken care of.">
+<link rel="canonical" href="https://ringandrespond.com/everything-sunny-does">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ring &amp; Respond">
+<meta property="og:title" content="Everything Sunny Does | Ring &amp; Respond">
+<meta property="og:description" content="Front-desk help wider than answering: morning list, booking pilot, insurance in build. Every claim carries its true state.">
+<meta property="og:url" content="https://ringandrespond.com/everything-sunny-does">
+<meta property="og:image" content="https://ringandrespond.com/assets/og.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="favicon.ico">
+<style>
+/* Daylight Pod (Concept H) production skin — inline so poll/websites/404 keep the previous shared stylesheet untouched. */
+/* Sunny by Ring & Respond — "Daylight Pod" (Concept H) production skin.
+   Glossy ice-white + cyan light-lines over the FACTS-locked page copy of
+   the 2026-11-07 rebuild. Boss's pick, 2026-11-07: "h is a go."
+   Guardrail from the round-3 research: daylight, not spaceship — bright,
+   clean, calm; cyan is spent on "Sunny is acting / your next step": CTAs,
+   live badges, the featured plan, and the demo-line furniture. Same
+   selectors as the Midnight Lab skin it replaces; content untouched. */
+:root{
+  --bg:#F2F8FC;--panel:#FFFFFF;--panel2:#EFF7FB;--band:#E8F4FA;
+  --ink:#0C2B3E;--body:#33566B;--muted:#466E84;
+  --accent:#12A5D6;--accent-ink:#0B7FA8;--ink-link:#096E94;--cta:#0B7FA8;
+  --line:#CFE6F0;--line-soft:rgba(12,43,62,.09);
+  --tag-bg:#E3F2F9;--tag-ink:#0B7FA8;
+  --live-bg:#DFF5E9;--live-ink:#177245;
+  --coming-bg:#FDF0DC;--coming-ink:#7A520E;
+  --urgent-bg:#FDECEA;--urgent-ink:#B23A1D;--urgent-line:rgba(200,70,40,.35);
+  --bar:rgba(255,255,255,.94);
+  --shadow-sm:0 2px 14px rgba(12,80,110,.07);
+  --shadow-lg:0 18px 50px rgba(12,80,110,.13);
+  --font:"Avenir Next","Segoe UI",Helvetica,Arial,sans-serif;
+  --display:"Avenir Next","Segoe UI",Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--font);font-size:17px;line-height:1.6;color:var(--body);background:var(--bg);background-image:radial-gradient(1100px 480px at 85% -60px,rgba(53,196,243,.14),transparent 60%),radial-gradient(900px 420px at -10% 240px,rgba(53,196,243,.08),transparent 60%);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--display);line-height:1.15;color:var(--ink);font-weight:700;letter-spacing:-.01em}
+h1{font-size:32px;line-height:1.13}
+h2{font-size:27px;margin-bottom:12px}
+h3{font-size:20px;margin-bottom:6px;letter-spacing:-.01em}
+p{margin-bottom:12px}
+a{color:var(--accent-ink)}
+img,video{max-width:100%;height:auto;display:block}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px;position:relative;z-index:2}
+section{padding:76px 0;position:relative;scroll-margin-top:96px}
+strong{color:var(--ink)}
+.grad{background:linear-gradient(92deg,var(--accent) 10%,var(--accent-ink) 60%,#35C4F3 95%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:14px 26px;border-radius:999px;background:var(--cta);color:#fff;font-weight:700;text-decoration:none;border:1px solid transparent;box-shadow:var(--shadow-sm)}
+.btn:hover{filter:brightness(1.06)}
+.btn-outline{background:rgba(255,255,255,.7);color:var(--accent-ink);border:1px solid #BFE0EE;box-shadow:none}
+.text-link{color:var(--ink-link);font-weight:600;display:inline-flex;align-items:center;min-height:48px}
+.badge{display:inline-flex;align-items:center;gap:7px;padding:4px 12px;border-radius:999px;font-size:11.5px;font-weight:800;letter-spacing:.06em;vertical-align:middle;white-space:nowrap}
+.badge-live{background:var(--live-bg);color:var(--live-ink)}
+.badge-coming{background:var(--coming-bg);color:var(--coming-ink)}
+.badge-build{background:var(--tag-bg);color:var(--tag-ink)}
+.badge-option{background:var(--tag-bg);color:var(--tag-ink);border:1px dashed rgba(11,127,168,.45)}
+.badge-demo{background:var(--tag-bg);color:var(--muted)}
+/* Daylight field + grid (pure CSS, GPU-cheap) */
+.aurora{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.aurora i{position:absolute;border-radius:50%;filter:blur(70px);opacity:.5}
+.aurora .o1{width:560px;height:560px;left:-140px;top:-180px;background:radial-gradient(circle,rgba(53,196,243,.20) 0%,transparent 65%)}
+.aurora .o2{width:520px;height:520px;right:-120px;top:-120px;background:radial-gradient(circle,rgba(41,183,232,.18) 0%,transparent 62%);opacity:.45}
+.aurora .o3{width:640px;height:640px;left:34%;bottom:-340px;background:radial-gradient(circle,rgba(53,196,243,.13) 0%,transparent 65%);opacity:.45}
+.gridlines{position:absolute;inset:0;pointer-events:none;z-index:0;background-image:linear-gradient(rgba(18,165,214,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(18,165,214,.045) 1px,transparent 1px);background-size:64px 64px;-webkit-mask-image:radial-gradient(760px 480px at 50% 0%,#000 30%,transparent 78%);mask-image:radial-gradient(760px 480px at 50% 0%,#000 30%,transparent 78%)}
+/* Top chip + glass pill nav */
+.topbar{position:relative;z-index:3;text-align:center;padding:16px 16px 0;font-size:14px;color:var(--muted)}
+.topbar .chip{display:inline-flex;align-items:center;gap:4px;background:rgba(255,255,255,.88);border:1px solid var(--line);border-radius:999px;padding:7px 16px;box-shadow:var(--shadow-sm)}
+.topbar strong{color:var(--accent-ink);white-space:nowrap}
+.live-dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#17A865;box-shadow:0 0 10px rgba(23,168,101,.5);vertical-align:middle;margin-right:8px;flex:none}
+.site-header{position:relative;z-index:60;padding:0 16px;margin-top:12px;background:transparent}
+.site-header .wrap{display:flex;align-items:center;gap:12px;min-height:62px;background:var(--bar);border:1px solid var(--line);border-radius:999px;padding:8px 10px 8px 18px;backdrop-filter:blur(16px) saturate(1.2);-webkit-backdrop-filter:blur(16px) saturate(1.2);box-shadow:0 12px 34px rgba(12,80,110,.13)}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink);min-height:48px;flex:none}
+.brand .brand-name{white-space:nowrap}
+.brand img{width:42px;height:42px;border-radius:50%;background:#fff;box-shadow:0 0 0 2px rgba(18,165,214,.35)}
+.brand .brand-name{line-height:1.12}
+.brand .brand-name b{display:block;font-size:17px;letter-spacing:-.01em}
+.brand .brand-name small{display:block;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent-ink);font-weight:700}
+.header-nav{margin-left:auto;display:flex;align-items:center;gap:4px}
+.header-nav a{color:var(--body);text-decoration:none;font-size:15px;font-weight:600;padding:10px 11px;min-height:48px;display:inline-flex;align-items:center}
+.header-nav a.btn{padding:11px 20px;min-height:44px;color:#fff}
+.lang-toggle{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;margin:0 4px;background:#fff}
+.lang-toggle button{min-height:44px;min-width:44px;padding:9px 11px;background:transparent;color:var(--muted);border:0;font-size:13.5px;font-weight:700;cursor:pointer}
+.lang-toggle button[aria-pressed="true"]{background:var(--cta);color:#fff}
+/* Hero */
+.hero{position:relative;padding:52px 0 84px;overflow:hidden;background:linear-gradient(180deg,#FFFFFF,var(--bg) 88%)}
+.date-line{font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-link);margin-bottom:16px}
+.eyebrow{font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink);margin-bottom:16px}
+.hero h1{color:var(--ink)}
+.hero .sub{color:var(--body);font-size:18.5px;max-width:720px}
+.hero .sub strong{color:var(--ink)}
+.slogan{font-style:italic;color:var(--ink-link);font-size:20px;font-weight:600}
+.boundary{border:1px solid var(--line);border-left:4px solid var(--accent);background:var(--panel2);padding:13px 17px;border-radius:14px;color:var(--body);max-width:720px;margin:18px 0;font-size:15.5px}
+.demo-chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.demo-chips span{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 15px;font-size:14px;color:var(--body)}
+.hero-grid{display:grid;grid-template-columns:1fr;gap:44px;align-items:start}
+@media(min-width:920px){.hero-grid{grid-template-columns:1.02fr 1fr}.hero h1{font-size:52px}}
+.es-h1{font-size:30px;line-height:1.15;color:var(--ink);font-weight:700;letter-spacing:-.01em;margin-bottom:12px;font-family:var(--display)}
+@media(min-width:720px){.es-h1{font-size:38px}}
+.hero .lang-es{border:1px solid var(--line);background:var(--panel);padding:20px;border-radius:18px;max-width:720px;margin-top:8px;box-shadow:var(--shadow-sm)}
+.hero .lang-es .sub{font-size:16.5px}
+/* Stage — daylight console (homepage) */
+.stage{position:relative}
+.sun-glow{position:absolute;inset:-46px -30px auto auto;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(53,196,243,.30) 0%,rgba(53,196,243,.10) 42%,transparent 68%);filter:blur(6px);pointer-events:none}
+.video-frame{position:relative;border-radius:26px;overflow:hidden;border:1px solid var(--line);background:#fff;box-shadow:var(--shadow-lg)}
+.video-frame::after{content:"";position:absolute;inset:10px;border-radius:19px;border:1.5px solid rgba(53,196,243,.45);pointer-events:none}
+.video-frame video{width:100%;aspect-ratio:4/3;object-fit:cover}
+.video-frame img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.work-card{position:absolute;border-radius:18px;padding:15px 17px;width:296px;max-width:84%;background:rgba(255,255,255,.95);border:1px solid var(--line);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:var(--shadow-lg);color:var(--body)}
+.work-card h4{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent-ink);margin-bottom:8px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.card-call{left:-16px;bottom:54px;border-color:rgba(18,165,214,.5)}
+.card-list{right:-12px;bottom:-36px}
+.card-spec{right:6px;top:-24px;width:auto;padding:9px 14px;border-radius:999px;font-size:12.5px;color:var(--accent-ink)}
+.wave{display:flex;align-items:flex-end;gap:3px;height:26px;margin:6px 0 9px}
+.wave i{flex:1;background:linear-gradient(180deg,#35C4F3,var(--cta));border-radius:3px}
+.transcript{font-size:14px;background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:9px 11px;margin:0;color:var(--body)}
+.checks{list-style:none;font-size:14px}
+.checks li{padding:6px 0;border-bottom:1px solid var(--line-soft);display:flex;gap:9px;align-items:baseline}
+.checks li:last-child{border-bottom:0}
+.checks .tick{color:var(--accent);font-weight:900}
+.urgent-tag{background:var(--urgent-bg);border:1px solid var(--urgent-line);color:var(--urgent-ink);font-size:11px;font-weight:800;border-radius:999px;padding:2px 9px;white-space:nowrap}
+/* Ticker (homepage) */
+.ticker{position:relative;z-index:2;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:rgba(255,255,255,.65);overflow:hidden;padding:13px 0}
+.ticker-track{display:flex;flex-wrap:wrap;justify-content:center}
+.ticker span{font-size:14.5px;color:var(--muted);padding:0 26px;white-space:nowrap}
+.ticker b{color:var(--ink);font-weight:700}
+/* Stat band */
+.stat-band{background:var(--band);border:1px solid var(--line);border-radius:24px;padding:28px;max-width:840px;box-shadow:var(--shadow-sm);color:var(--body)}
+.stat-band strong{color:var(--ink)}
+.stat-wrap{padding:44px 0 8px}
+/* Hear-it strip */
+.hear-strip{background:var(--cta);color:#fff;padding:18px 0;text-align:center;position:relative;z-index:2}
+.hear-strip p{margin:0;font-size:19px;font-weight:800}
+.hear-strip a{color:#fff;display:inline-flex;align-items:center;min-height:48px;padding:6px 10px}
+/* Day pairs */
+.day p,.ledger p{color:var(--body)}
+.pair{position:relative;max-width:880px;margin:0 auto 22px;background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:26px;overflow:hidden;color:var(--body);box-shadow:var(--shadow-sm)}
+.pair::before{content:"";position:absolute;top:0;left:26px;right:26px;height:1px;background:linear-gradient(90deg,transparent,var(--accent),transparent);opacity:.55}
+.pair p strong,.pair h3{color:var(--ink)}
+.time-stamp{font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-ink);margin-bottom:9px}
+.vignette{background:var(--panel2);border:1px solid var(--line);border-radius:14px;padding:14px;margin:10px 0}
+.vignette svg{display:block;width:100%;height:auto}
+.gold-rule{border:0;border-top:1px solid rgba(18,165,214,.45);margin:15px 0}
+/* Dashboard */
+.dashboard{background:linear-gradient(180deg,var(--band),var(--bg));overflow:hidden}
+.dashboard .lede{color:var(--body);max-width:720px}
+.dash-mock{background:var(--panel);color:var(--body);border:1px solid var(--line);border-radius:22px;padding:24px;max-width:880px;margin:26px auto 0;position:relative;box-shadow:var(--shadow-lg)}
+.dash-mock h3{color:var(--ink)}
+.dash-badge{position:absolute;top:-14px;right:16px;background:var(--cta);color:#fff;font-size:12px;font-weight:800;padding:6px 13px;border-radius:999px;box-shadow:var(--shadow-sm)}
+.dash-grid{display:grid;grid-template-columns:1fr;gap:16px;margin-top:12px}
+.dash-panel{background:var(--panel2);border:1px solid var(--line);border-radius:14px;padding:16px;color:var(--body)}
+.dash-panel h4{font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent-ink);margin-bottom:8px}
+.dash-panel ul{list-style:none}
+.dash-panel li{padding:9px 0;border-bottom:1px solid var(--line-soft);display:flex;justify-content:space-between;gap:10px;align-items:center;font-size:15px}
+.dash-panel li:last-child{border-bottom:0}
+.dash-panel li span:first-child{color:var(--body)}
+.dash-panel p{color:var(--body)}
+.tag-urgent{background:var(--urgent-bg);border:1px solid var(--urgent-line);color:var(--urgent-ink);font-size:11px;font-weight:800;padding:3px 9px;border-radius:999px;white-space:nowrap}
+.tag-std{background:var(--tag-bg);color:var(--ink-link);font-size:11px;font-weight:700;padding:3px 9px;border-radius:999px;white-space:nowrap}
+.big-count{font-size:19px;font-weight:800;color:var(--ink);letter-spacing:-.01em}
+/* Switch graphic */
+.switch-row{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:12px 0;color:var(--body)}
+.switch{width:72px;height:40px;border-radius:999px;background:linear-gradient(135deg,#35C4F3,var(--cta));position:relative;flex:none;box-shadow:var(--shadow-sm)}
+.switch::after{content:"";position:absolute;top:5px;right:5px;width:30px;height:30px;border-radius:50%;background:#fff}
+.switch.off{background:#C9DCE6;box-shadow:none}
+.switch.off::after{right:auto;left:5px}
+.switch.neutral{background:#C9DCE6;box-shadow:none}
+.switch.neutral::after{left:21px;right:auto}
+/* Ledger */
+.ledger-cols{display:grid;grid-template-columns:1fr;gap:22px}
+.ledger-col{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:25px;box-shadow:var(--shadow-sm)}
+.ledger-col.live{border-top:3px solid var(--accent)}
+.ledger-col.coming{border-top:3px dashed rgba(154,106,20,.55)}
+.ledger-col ul{list-style:none}
+.ledger-col li{padding:10px 0;border-bottom:1px solid var(--line-soft);font-size:15.5px;color:var(--body)}
+.ledger-col li strong{color:var(--ink)}
+.ledger-col li:last-child{border-bottom:0}
+.gate{font-size:14px;color:var(--muted);font-style:italic}
+.note-box{border:1px solid var(--line);border-left:4px solid var(--accent);background:var(--panel2);border-radius:16px;padding:22px;max-width:880px;color:var(--body)}
+.note-box h3{color:var(--ink)}
+/* Price */
+.price-cards{display:grid;grid-template-columns:1fr;gap:20px;max-width:780px;margin:24px auto}
+.price-card{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:28px;text-align:left;box-shadow:var(--shadow-sm)}
+.price-card p{color:var(--body)}
+.price-card.featured{border:2px solid var(--accent);box-shadow:var(--shadow-lg)}
+.price{font-size:46px;color:var(--ink);font-weight:800;letter-spacing:-.03em;font-family:var(--display)}
+.guarantee{border:1px solid var(--line);border-radius:18px;padding:22px;max-width:720px;margin:22px auto;background:var(--band)}
+.guarantee p{color:var(--body)}
+.baa{max-width:720px;margin:16px auto;font-weight:700;color:var(--ink)}
+.center{text-align:center}
+.center p{margin-left:auto;margin-right:auto}
+/* How */
+.how{background:linear-gradient(165deg,var(--band),var(--bg) 75%);overflow:hidden}
+.steps{display:grid;grid-template-columns:1fr;gap:16px;list-style:none;margin-top:22px}
+.steps li{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px;color:var(--body);box-shadow:var(--shadow-sm)}
+.steps h3{color:var(--ink)}
+.step-num{font-size:34px;font-weight:800;color:var(--accent);letter-spacing:-.02em;line-height:1;margin-bottom:8px}
+/* Languages / proof / FAQ */
+.lang-proof p{color:var(--body)}
+.faq-item{border:1px solid var(--line);border-radius:16px;padding:20px 22px;max-width:880px;margin:0 auto 14px;background:var(--panel);box-shadow:var(--shadow-sm)}
+.faq-item h3{font-size:19px;color:var(--ink)}
+.faq-item p{color:var(--body);margin-bottom:0}
+/* Plain content sections (pricing / how-it-works bodies) */
+section p,section li{color:var(--body)}
+section p strong,section li strong{color:var(--ink)}
+section h3{margin-top:22px}
+section h3:first-child{margin-top:0}
+table{border-collapse:separate;border-spacing:0;width:100%;margin:18px 0;font-size:15px;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--panel)}
+th,td{padding:12px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line-soft)}
+tr:last-child td{border-bottom:0}
+th{background:var(--band);color:var(--ink);font-size:14.5px}
+td{color:var(--body)}
+td:first-child{color:var(--ink)}
+.table-scroll{overflow-x:auto}
+@media(max-width:640px){
+  .table-scroll{overflow-x:visible}
+  .table-scroll table,.table-scroll tbody,.table-scroll tr,.table-scroll td{display:block;width:100%}
+  .table-scroll tr:first-child{display:none}
+  .table-scroll tr{padding:10px 0;border-bottom:1px solid var(--line-soft)}
+  .table-scroll tr:last-child{border-bottom:0}
+  .table-scroll td{border-bottom:0;padding:3px 14px}
+  .table-scroll td:first-child{font-weight:700}
+}
+/* Footer */
+.footer-cta{background:radial-gradient(720px 380px at 50% 118%,rgba(53,196,243,.22),transparent 65%),linear-gradient(180deg,var(--bg),var(--band));text-align:center;overflow:hidden}
+.footer-cta p{color:var(--body);max-width:640px;margin-left:auto;margin-right:auto}
+footer{background:#EAF4F9;color:var(--muted);padding:28px 0 110px;font-size:14px;border-top:1px solid var(--line)}
+footer a{color:var(--accent-ink);display:inline-flex;align-items:center;min-height:48px;padding:6px 8px}
+footer nav{display:flex;flex-wrap:wrap;gap:4px 10px}
+footer p{color:var(--muted)}
+/* Mobile call bar */
+.call-bar{position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--bar);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:8px 12px calc(8px + env(safe-area-inset-bottom));display:none;border-top:1px solid var(--line)}
+.call-bar a{display:flex;align-items:center;justify-content:center;min-height:48px;background:var(--cta);color:#fff;font-weight:800;text-decoration:none;border-radius:999px}
+.call-bar.show{display:block}
+/* Language toggle states */
+.lang-es{display:none}
+body.es .lang-es{display:block}
+body.es .lang-en-hero{display:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+@media (min-width:720px){
+  h1{font-size:42px}
+  h2{font-size:31px}
+  .dash-grid{grid-template-columns:1fr 1fr}
+  .ledger-cols{grid-template-columns:1fr 1fr}
+  .price-cards{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  footer{padding-bottom:32px}
+  .call-bar{display:none !important}
+}
+@media(max-width:760px){
+  .header-nav a:not(.btn){display:none}
+  .header-nav a.btn{white-space:nowrap;padding:10px 15px;font-size:14px}
+  .lang-toggle button{min-width:38px;padding:8px 7px}
+  .brand .brand-name b{font-size:16px}
+  .brand .brand-name small{display:none}
+  .brand img{width:36px;height:36px}
+  .site-header .wrap{gap:8px;padding:6px 8px 6px 12px}
+  .header-nav{gap:2px}
+  .header-nav a.btn{padding:10px 14px;font-size:13.5px}
+  .hero-grid{display:flex;flex-direction:column}
+  .stage{order:-1;width:100%}
+  .hero h1{font-size:36px}
+  .hero{padding-top:36px}
+  h2{font-size:26px}
+  .work-card{position:relative;left:auto;right:auto;bottom:auto;top:auto;width:100%;max-width:100%;margin-top:12px}
+  .card-spec{display:none}
+}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *{animation:none !important;transition:none !important}
+}
+
+/* [GRAFT 8] Sample C rollout (2026-11-08) — pricing comparison table (VERDICTS §3 format) */
+.pt-wrap{overflow-x:auto;margin-top:22px;padding-bottom:6px;text-align:left}
+.ptable{display:grid;grid-template-columns:repeat(4,minmax(180px,1fr));min-width:800px;background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow-sm)}
+.pcol{padding:0 0 20px;position:relative}
+.pcol + .pcol{border-left:1px solid var(--line)}
+.pcol .rule{height:6px}
+.pcol.c1 .rule{background:var(--muted)}.pcol.c2 .rule{background:var(--accent)}.pcol.c3 .rule{background:#A47C52}.pcol.c4 .rule{background:var(--ink)}
+.pcol .pop{position:absolute;top:0;left:50%;transform:translateX(-50%);background:var(--accent);color:#fff;font-size:12.5px;font-weight:800;letter-spacing:.04em;padding:7px 18px;border-radius:0 0 12px 12px;white-space:nowrap;z-index:1}
+.pcol h3{text-align:center;font-size:20px;margin:36px 12px 2px}
+.pcol.c2 h3{margin-top:46px}
+.pcol .tag{text-align:center;font-size:13px;color:var(--muted);padding:0 14px;min-height:38px;margin:0}
+.pill{margin:10px auto 4px;width:fit-content;color:#fff;font-weight:800;font-size:26px;padding:9px 24px;border-radius:999px;line-height:1.2}
+.pill small{font-size:13px;font-weight:600;opacity:.85}
+.pcol.c1 .pill{background:var(--muted)}.pcol.c2 .pill{background:var(--accent)}.pcol.c3 .pill{background:#A47C52}.pcol.c4 .pill{background:var(--ink)}
+.pstatus{text-align:center;margin:8px 0 12px}
+.prow{display:flex;gap:9px;align-items:flex-start;padding:11px 16px;font-size:13.8px;min-height:66px;color:var(--body);margin:0}
+.prow.alt{background:#F4FAFD}
+.prow .mk{font-weight:900;font-size:15px;line-height:1.35;flex:none}
+.prow.yes .mk{color:var(--accent-ink)}
+.pcol.c3 .prow.yes .mk{color:#8A5A14}
+.pcol.c4 .prow.yes .mk{color:var(--ink)}
+.prow.txt{justify-content:center;font-weight:800;color:var(--ink);font-size:15.5px;align-items:center;text-align:center}
+.pbtn{display:block;margin:14px 16px 0;text-align:center;border:2px solid var(--ink);color:var(--ink);font-weight:700;padding:11px 10px;border-radius:999px;font-size:15px;background:#fff;cursor:pointer;width:calc(100% - 32px);font-family:inherit;text-decoration:none}
+.pcol.c2 .pbtn{background:var(--accent);border-color:var(--accent);color:#fff}
+.pbtn.soon{border-color:var(--line);color:var(--muted)}
+.pgate{font-size:12.3px;color:var(--coming-ink);padding:10px 16px 0;text-align:center;margin:0}
+.textlink{background:none;border:0;color:#0B7FA8;font:inherit;font-weight:700;text-decoration:underline;cursor:pointer;padding:0}
+
+</style>
+<style>
+.cap-hero{max-width:920px;margin:28px auto 6px;padding:32px 28px;background:#e8f5ef;border-radius:24px;text-align:center}
+.cap-hero h1{font-size:36px;margin:0 0 12px;color:#004d40}.cap-hero p{font-size:19px;line-height:1.5;margin:8px}
+.cap-tag{text-align:center;font-size:22px;font-weight:700;color:#b77900;margin:22px 0 0}
+.cap-logo{display:block;margin:26px auto 0;width:150px;height:150px;object-fit:contain}
+main.cap{max-width:1100px;margin:auto;padding:10px 20px 48px}
+main.cap h2.sec{color:#004d40;font-size:30px;margin:36px 0 6px}
+main.cap .sub{color:#456;margin:0 0 16px;font-size:17px}
+main.cap .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+main.cap .card{background:#fff;border:2px solid #dcebe3;border-radius:18px;padding:18px;box-shadow:0 2px 10px rgba(0,0,0,.05)}
+main.cap .card h3{margin:8px 0;font-size:21px;color:#123f35}main.cap .card p{margin:0;line-height:1.5;color:#345}
+main.cap .badge{display:inline-block;font-size:13px;font-weight:800;letter-spacing:.06em;padding:5px 10px;border-radius:999px;color:#fff}
+main.cap .live{background:#15803d}main.cap .pilot{background:#b77900}main.cap .build{background:#6d28d9}main.cap .coming{background:#64748b}
+main.cap .price{font-size:36px;font-weight:800;color:#004d40}main.cap .price small{font-size:16px;color:#567}
+main.cap .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+main.cap .step{background:#fff8e1;border-radius:14px;padding:14px;text-align:center;font-weight:700;color:#5b4300}
+main.cap .end{text-align:center;background:#123f35;color:#fff;border-radius:24px;padding:34px 22px;margin-top:36px}
+main.cap .end h2{font-size:32px;margin:0 0 10px;color:#fff}main.cap .end p{font-size:18px;line-height:1.5}
+main.cap .door{display:inline-block;background:#ffb300;color:#123f35;font-weight:800;font-size:19px;padding:14px 26px;border-radius:999px;margin-top:10px;text-decoration:none}
+main.cap .note{font-size:14px;text-align:center;margin-top:18px}
+</style>
+</head>
+<body>
+<header class="hdrB-header">
+  <div class="hdrB-pill">
+    <a class="hdrB-brand" href="/"><img src="assets/mark.webp" alt="Ring &amp; Respond handset-sun logo" width="42" height="42"><span><b>Sunny</b><small>by Ring &amp; Respond</small></span></a>
+    <nav class="hdrB-nav" aria-label="Main">
+      <a class="hdrB-link" href="/how-it-works">How it works</a>
+      <a class="hdrB-link" href="/pricing">Pricing</a>
+      <a class="hdrB-link" href="/everything-sunny-does">Everything Sunny does</a>
+      <div class="hdrB-guides">
+        <button type="button" class="hdrB-guides-btn" id="hdrB-guides-btn" aria-haspopup="true" aria-expanded="false" aria-controls="hdrB-drop">Guides <span class="hdrB-caret" aria-hidden="true">▾</span></button>
+        <div class="hdrB-drop" id="hdrB-drop" role="menu" aria-label="Guides">
+          <a role="menuitem" href="/dental-answering-service">Buyer's Guide: Dental Answering Services</a>
+          <a role="menuitem" href="/hipaa-ai-receptionist-dental">HIPAA &amp; AI Receptionists</a>
+          <a role="menuitem" href="/ai-receptionist-vs-answering-service">AI vs. Answering Service</a>
+          <a role="menuitem" href="/dental-emergency-after-hours">After-Hours Emergencies</a>
+        </div>
+      </div>
+    </nav>
+      <span class="lang-toggle" role="group" aria-label="Language">
+        <button type="button" id="btn-en" aria-pressed="true">EN</button>
+        <button type="button" id="btn-es" aria-pressed="false">ES</button>
+      </span>
+      <a class="btn hdrB-cta" href="/pricing.html">Join the pilot</a>
+      <button type="button" class="hdrB-burger" id="hdrB-burger" aria-label="Menu" aria-expanded="false" aria-controls="hdrB-panel">☰</button>
+  </div>
+  <div class="hdrB-panel" id="hdrB-panel">
+      <a href="/how-it-works">How it works</a>
+      <a href="/pricing">Pricing</a>
+      <a href="/everything-sunny-does">Everything Sunny does</a>
+      <div class="hdrB-group">Guides</div>
+      <a class="hdrB-sub" href="/dental-answering-service">Buyer's Guide: Dental Answering Services</a>
+      <a class="hdrB-sub" href="/hipaa-ai-receptionist-dental">HIPAA &amp; AI Receptionists</a>
+      <a class="hdrB-sub" href="/ai-receptionist-vs-answering-service">AI vs. Answering Service</a>
+      <a class="hdrB-sub" href="/dental-emergency-after-hours">After-Hours Emergencies</a>
+  </div>
+</header>
+<img class="cap-logo" src="assets/mark.webp" alt="Ring &amp; Respond handset-sun logo">
+<p class="cap-tag">Your front desk, taken care of.</p>
+<section class="cap-hero"><h1>Sunny takes care of the front desk,<br>so your team can take care of patients.</h1>
+<p>Phones ringing. Patient waiting. One person doing every job. Sunny takes the overflow and the night — then hands your manager one clear morning list. Urgent first. Nothing lost in voicemail.</p>
+<p><strong>Everything Sunny can do is below — including what is still in build. Every claim carries its true state.</strong></p></section>
+<main class="cap">
+<h2 class="sec">At the desk, every day</h2><p class="sub">In menu order: after-hours, morning list, recall, confirmations, insurance.</p>
+<div class="grid">
+<div class="card"><span class="badge pilot">PILOT</span><h3>After-hours answering</h3><p>Sunny answers when the office is closed, cares first, captures caller, pain, callback number and next step. Pilot open.</p></div>
+<div class="card"><span class="badge pilot">PILOT</span><h3>Morning callback list</h3><p>Manager opens one list, urgent first — who called, what hurts, how to reach them, what happens next. The team starts ahead.</p></div>
+<div class="card"><span class="badge pilot">PILOT</span><h3>Booking help</h3><p>Appointment booking proven on test keys (6 of 6). No real practice connected yet — that is why it says pilot, not live.</p></div>
+<div class="card"><span class="badge build">IN BUILD</span><h3>Missed-call text-back</h3><p>Proven in testing, waiting on carrier A2P approval before any office can use it.</p></div>
+<div class="card"><span class="badge coming">COMING</span><h3>Recall</h3><p>Sunny calls patients who are due and helps them come back. On the menu after answering proof.</p></div>
+<div class="card"><span class="badge coming">COMING</span><h3>Confirmations</h3><p>Appointment confirmations handled for the desk, so chairs stay filled and no-shows drop.</p></div>
+<div class="card"><span class="badge build">IN BUILD</span><h3>Insurance verification</h3><p>Eligibility and benefits checked before the visit. Built and tested in sandbox; not sold, not live.</p></div>
+<div class="card"><span class="badge coming">COMING</span><h3>Care calls &amp; balance reminders</h3><p>Follow-up care calls and gentle balance reminders for the front desk. Coming after the core proof.</p></div>
+<div class="card"><span class="badge live">LIVE</span><h3>Reviews QR</h3><p>QR review door is live. Review texting is <span class="badge coming">COMING</span>.</p></div>
+</div>
+
+<h2 class="sec">Languages</h2><p class="sub">Spelled whole, states honest.</p>
+<div class="grid">
+<div class="card"><span class="badge live">LIVE</span><h3>English</h3><p>Sunny answers in English today.</p></div>
+<div class="card"><span class="badge coming">COMING</span><h3>Spanish</h3><p>Coming soon — first of the three, after proof and ear check.</p></div>
+<div class="card"><span class="badge coming">COMING</span><h3>Arabic</h3><p>Coming soon, after proof with an outside speaker.</p></div>
+<div class="card"><span class="badge coming">COMING</span><h3>Farsi</h3><p>Coming soon, after proof and ear check.</p></div>
+</div>
+
+<h2 class="sec">The manager's desk</h2><p class="sub">One picture: caller, pain, callback, next step, owner.</p>
+<div class="grid">
+<div class="card"><span class="badge pilot">PILOT</span><h3>Manager sign-off portal</h3><p>Urgent first, approvals in one place. Sample data until privacy paper clears.</p></div>
+<div class="card"><span class="badge live">LIVE</span><h3>Smart list</h3><p>Urgent sort, follow-up drafts, missing-callback warnings. Live in the portal on sample data; a human approves every send.</p></div>
+<div class="card"><span class="badge build">IN BUILD</span><h3>Authority Slider</h3><p>You choose: approve first, handle it and tell me, or handle it quietly. Urgent and money never slide.</p></div>
+<div class="card"><span class="badge live">LIVE</span><h3>Hear Sunny</h3><p>Listen to a sample call before you decide anything. Invented caller, labelled sample.</p></div>
+</div>
+
+<h2 class="sec">How we work, in detail</h2><p class="sub">Start messy. Show the homework. Measure our own work.</p>
+<div class="steps"><div class="step">Start messy</div><div class="step">Ask what is missing</div><div class="step">Homework, with numbers</div><div class="step">Build block by block</div><div class="step">Find the error</div><div class="step">Fix it to zero</div><div class="step">Measure our work</div><div class="step">Finished result</div><div class="step">One door</div></div>
+
+<h2 class="sec">Simple prices</h2><p class="sub">$0 setup. Month to month. Paid 30-day pilot, money back.</p>
+<div class="grid">
+<div class="card"><span class="badge pilot">PILOT</span><h3>After-Hours</h3><div class="price">$199<small>/month</small></div><p>Night and closed-hours capture, morning list included.</p></div>
+<div class="card"><span class="badge pilot">PILOT</span><h3>24/7 Complete</h3><div class="price">$299<small>/month</small></div><p>Overflow and around-the-clock front-desk help.</p></div>
+<div class="card"><span class="badge coming">COMING</span><h3>Booked</h3><div class="price">$449<small>/month</small></div><p>Join the list only. No buy path until it is built and proven.</p></div>
+<div class="card"><span class="badge coming">COMING</span><h3>Complete System</h3><div class="price">$549<small>/month</small></div><p>Join the list only. No buy path until it is built and proven.</p></div>
+</div>
+
+<section class="end"><h2>Manager opens the list. Breathes. Team starts ahead.</h2>
+<p>That is the ending Sunny is built for — front desk taken care of, patients taken care of.</p>
+<a class="door" href="/hear-sunny">Hear Sunny first</a>
+<p class="note" style="color:#cfe8dc">States checked December 2026. LIVE, PILOT, IN BUILD and COMING mean exactly what they say — nothing upgraded.</p></section>
+</main>
+<footer>
+  <div class="wrap">
+    <nav aria-label="Footer">
+      <a href="index.html">Home — Sunny, AI receptionist for dental offices</a>
+      <a href="pricing.html">Pricing — dental answering service cost</a>
+      <a href="everything-sunny-does.html">Everything Sunny does — full capability list with true states</a>
+      <a href="how-it-works.html">How It Works — how Sunny works, step by step</a>
+      <a href="https://ringandrespond.com/websites">Websites — website design for local businesses</a>
+      <a>Office dashboard — app.ringandrespond.com (in build)</a>
+      <a href="poll.html">One question for shop owners</a>
+      <a href="/privacy">Privacy Policy</a>
+      <a href="/terms">Terms of Service</a>
+    </nav>
+    <p>Ring &amp; Respond · Sunny by Ring &amp; Respond · Your front desk, taken care of. · <a href="tel:+16192150371">(619) 215-0371</a> · <a href="mailto:hello@ringandrespond.com">hello@ringandrespond.com</a></p>
+    <p>Updated December 2026</p>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
+</body>
+</html>
